@@ -2,7 +2,7 @@
 
 # GyroLight
 
-This application demonstrates motion-controlled screen brightness for HarmonyOS Lite Wearable devices. It uses the accelerometer sensor to detect arm tilt and dynamically adjusts the screen's background color from black to white, creating a hands-free display control experience.
+This application demonstrates motion-controlled screen brightness for HarmonyOS SportWatch devices. It uses the accelerometer sensor to detect arm tilt and dynamically adjusts the screen's background color from black to white, creating a hands-free display control experience.
 
 # Preview
 <div>
@@ -14,7 +14,7 @@ This application demonstrates motion-controlled screen brightness for HarmonyOS 
 * **Motion-Controlled Display:** Adjust screen brightness by raising or lowering your arm, useful for quick visibility adjustments without touching the screen.
 * **Gesture-Based Interface:** Demonstrates natural interaction patterns for wearable devices using body motion.
 * **Ambient Adaptation:** Quickly switch between dark and light display modes based on arm position.
-* **Learning & Experimentation:** Developers can use this as a practical example to understand HarmonyOS Lite Wearable sensor APIs and motion-based interactions.
+* **Learning & Experimentation:** Developers can use this as a practical example to understand HarmonyOS SportWatch sensor APIs and motion-based interactions.
 
 
 # Tech Stack
@@ -51,7 +51,7 @@ entry/src/main/
 ## Limitations
 
 * Calibration resets on app restart; neutral position is set when app launches.
-* Background execution not supported on Lite Wearable devices.
+* Background execution not supported on SportWatch devices.
 
 
 # License
